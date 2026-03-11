@@ -1,0 +1,35 @@
+{
+  "google": {
+    "name": "Discovery Graphics",
+    "category": "Tienda de material escolar",
+    "address": "Brisas del Golf, San Miguelito, Provincia de Panamá",
+    "phone": "392-3160",
+    "website": "",
+    "hours": {
+      "info": "miércoles, De 11 a.m. a 9 p.m., Copiar el horario de atención"
+    },
+    "rating": "4.5",
+    "review_count": "",
+    "reviews": [
+      {
+        "name": "Martin Hernandez Aranda\n1 opinión",
+        "stars": "4",
+        "text": "Martin Hernandez Aranda"
+      },
+      {
+        "name": "Martin Hernandez Aranda\n1 opinión",
+        "stars": "4",
+        "text": "Martin Hernandez Aranda"
+      }
+    ],
+    "photos_downloaded": [
+      "C:\\Users\\humbe\\selling websites\\_temp_assets\\maps_photo_1.jpg"
+    ]
+  },
+  "social": {},
+  "socials_urls": {
+    "instagram": "",
+    "facebook": ""
+  },
+  "scraped_at": "2026-03-11T13:59:37.895120"
+}
